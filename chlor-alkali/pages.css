@@ -1,0 +1,9 @@
+.xy-return {text-decoration:none;color:inherit;display:inline-flex;align-items:center;font-weight:600}
+.side-foot .xy-return:hover{ text-decoration:underline }
+.xy-empty{text-align:center;padding:clamp(20px,6vw,76px) 8px}
+.xy-empty p{margin:12px auto 22px;line-height:1.8}
+.modal p{line-height:1.85;font-size:14px;margin:14px 0}
+#xyHelp{white-space:nowrap}
+#syncBadge{white-space:nowrap}
+.brand .xy-return{display:flex;flex-direction:column;align-items:flex-start}
+@media(max-width:700px){#xyHelp{padding:5px 9px;font-size:12px}}

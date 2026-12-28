@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>氯碱能源化工数据集 · 四维数据工作台</title>
+<link rel="stylesheet" href="./static/css/app.css?v=daily1218c"/>
+<link rel="stylesheet" href="./static/css/sodium.css?v=d4arc1217d"/>
+<link rel="stylesheet" href="./static/css/glass.css?v=reel1218"/>
+<script src="./static/vendor/echarts.min.js"></script>
+<script type="importmap">{"imports":{"three":"./static/vendor/three.module.min.js"}}</script>
+<link rel="stylesheet" href="./pages.css">
+<link rel="icon" href="../芯元AI/assets/mark.svg">
+<meta name="description" content="芯元AI · 氯碱能源化工数据集，三维厂区、设备台账与四维预警交互演示。">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand"><a href="../芯元AI/#cases-chlor" class="xy-return" aria-label="返回芯元AI">
+      <div class="k">CHLOR-ALKALI ENERGY &amp; CHEMICAL DATASET</div>
+      <div class="t">氯碱能源化工数据集</div>
+      <div class="s">四维数据工作台 · 稳定生产 · 提效</div>
+    </a></div>
+    <nav class="nav" id="nav"></nav>
+    <nav class="nav-bottom" id="navBottom" aria-label="数据与配置"></nav>
+    <div class="side-foot">
+      <a href="../芯元AI/#cases-chlor" class="xy-return">← 返回芯元AI</a><br/>
+      演示数据 · 刷新后重置
+    </div>
+  </aside>
+  <div class="main">
+    <header class="topbar">
+      <div class="tt">
+        <h1 id="pageTitle">数据驾驶舱</h1>
+        <div class="sub" id="pageSub"></div>
+      </div>
+      <div class="right">
+        <span class="pill gray" id="syncBadge">演示数据 · 初始化中</span>
+        <span id="redlinePill" class="pill green">● 红线 0 触发</span>
+        <button class="btn" id="xyHelp">演示说明</button>
+      </div>
+    </header>
+    <main class="view" id="view"><div class="loading">加载中…</div></main>
+  </div>
+</div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" id="modalBox"></div>
+</div>
+<div id="toast"></div>
+
+<script src="./static/js/app.js?v=glass1218"></script>
+
+<script src="./static/js/views_a.js?v=reel1218"></script>
+<script src="./static/js/views_b.js?v=glass1218"></script>
+<script src="./pages.js"></script>
+</body>
+</html>

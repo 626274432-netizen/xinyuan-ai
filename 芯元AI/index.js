@@ -44,6 +44,15 @@ const cases=[
     "M3 9h18v11H3zM3 9 2 5l18-3 1 4L3 9Zm4-5 3 3m3-4 3 3m-6 6 5 2.5-5 2.5z",
     "tvc/index.html",
     "影像"
+  ],
+  [
+    "chlor",
+    "氯碱能源化工数据集",
+    "能源化工",
+    "在三维厂区点选装置，查看设备档案、班次能耗和四维预警。",
+    "M9 3h6M10 3v7L4 19q-1 2 1 2h14q2 0 1-2l-6-9V3M7 15h10",
+    "../chlor-alkali/",
+    "氯碱"
   ]
 ];
 let active=0;const num=i=>String(i+1).padStart(2,'0');
