@@ -28,3 +28,7 @@ dialog{width:min(92vw,540px);border:0;max-height:91dvh;overflow:auto;color:var(-
   .menu .item .idx {display:none}
   .menu .item .icon {width:22px}
 }
+
+@media(min-width:1231px) {
+  .menu .item {gap:min(1.45vw,19px)}
+}
