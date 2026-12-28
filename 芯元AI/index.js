@@ -62,6 +62,15 @@ const cases=[
     "M3 4h18v13H3zM8 21h8m-4-4v4M7 12l3-3 3 3 4-5m-3 0h3v3",
     "../studio/",
     "备课"
+  ],
+  [
+    "village",
+    "芯元智村",
+    "数字乡村",
+    "旋转三维村庄，点选建筑查台账，跟进工程进度和村民报修。",
+    "M3 10 12 3l9 7M5 9v11h14V9M10 20v-6h4v6",
+    "../village/",
+    "村务"
   ]
 ];
 let active=0;const num=i=>String(i+1).padStart(2,'0');
