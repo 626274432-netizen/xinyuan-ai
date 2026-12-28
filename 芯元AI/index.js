@@ -53,6 +53,15 @@ const cases=[
     "M9 3h6M10 3v7L4 19q-1 2 1 2h14q2 0 1-2l-6-9V3M7 15h10",
     "../chlor-alkali/",
     "氯碱"
+  ],
+  [
+    "studio",
+    "芯元AI工作台 3.0",
+    "智慧教育",
+    "编辑教案与课件，从题库组卷，查看 4B 识题和批改实测样例。",
+    "M3 4h18v13H3zM8 21h8m-4-4v4M7 12l3-3 3 3 4-5m-3 0h3v3",
+    "../studio/",
+    "备课"
   ]
 ];
 let active=0;const num=i=>String(i+1).padStart(2,'0');
